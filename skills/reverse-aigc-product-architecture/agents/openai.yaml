@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIGC 产品架构逆向分析"
+  short_description: "拆解生图、生视频、音频与多模态创作产品的 Agent 和资产架构"
+  default_prompt: "使用 $reverse-aigc-product-architecture 基于这些页面截图拆解 AIGC 创作旅程、Agent、工具、模型、上下文和媒体资产。"
